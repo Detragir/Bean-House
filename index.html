@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+        <link rel="stylesheet" href="bootstrap-5.3.6-dist/bootstrap-5.3.6-dist/css/bootstrap.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+
+
+        <script src="script.js" defer></script>
+        <link rel="website icon" type="png/jpg"  href="img/logo.png">
+        <title>Bean House</title>
+    </head>
+    
+    <body>
+        <main>
+        <!---(Start) Div_Nav Bar--->
+        <div>
+           <ul class="menu" id="menu">
+            <li><a href="#home" class="dtabs">Home</a></li>
+            <li><a href="#discover" class="dtabs">Discover</a></li>
+            <li><a href="#contact" class="dtabs">Contact</a></li>
+            <li><a href="#about" class="dtabs">About</a></li>
+
+            <button class="btn btn-primary mx-5" onclick="location.href='login/index.html'">Sign In</button>
+
+            <a href="#" class="close">
+                <span>
+                    <i class="fa-solid fa-xmark"></i>
+                </span>
+            </a>
+           </ul>
+        </div>
+
+        <a href="#menu" class="hamburger">
+            <span class="material-icons"> 
+                <i class="fa-solid fa-bars"></i>
+            </span>
+        </a>
+
+
+        <div class="div_nav">
+            <div class="div1">
+            <li><a href="index.html">
+                <img src="img/logo.png" alt="Bean House logo" width="40">
+                <span style="color: white;">Bean House</span>
+                </a></li>
+            </div>
+             
+
+            <div class="div2">
+                <ol>
+                    <li><a href="#home" class="dtabs">Home</a></li>
+                    <li><a href="#discover"class="dtabs">Discover</a></li>
+                    <li><a href="#contact"class="dtabs">Contact</a></li>
+                    <li><a href="#about"class="dtabs">About</a></li>
+                    <button class="btn btn-primary mx-2" onclick="location.href='login/index.html'">Sign In</button>
+                </ol>
+            </div>
+        </div>
+        <!---(End) Div_Nav Bar--->
+
+        <!---(Start) Banner--->
+        <div class="banner" id="home">
+            <div class="overlay"> </div>
+
+            <video id="bannerVideo" autoplay muted loop playsinline poster="img/logo.png">
+               <source src="video/video.mp4" type="video/mp4">
+             </video>
+
+            <img id="pauseImage" class="pause-image" src="img/pause.jpg" alt="">
+
+            <div class="banner-desc">
+                <h1>Start your day with the best</h1>
+                <p>Where every cup is brewed with passion, every sip brings a little joy, and every moment becomes special. Explore our coffee, desserts and services. </p>
+                <button type="button" onclick="location.href='#discover'">Learn More</button>
+            </div> 
+
+            <audio id="bannerMusic" src="audio/jingle.wav" loop></audio>
+
+<button type="button" id="musicBtn" class="music-btn" aria-label="Play music">
+    <i class="fa-solid fa-music"></i>
+</button>
+            
+            <button type="button" id="videoBtn" class="video-btn" aria-label="Pause video">
+               <i class="fa-solid fa-pause"></i>
+            </button>
+
+        </div>
+        <!---(End) Banner--->
+
+        <!---(Start) Container--->
+        <div class="container">
+            <div class="Discover" id="discover">   
+                <h1 class="ch1-Style"> Explore</h1>
+        </div>
+        <!---(End) Container--->
+
+        <!---(Start) Flex-Container--->
+<section class="container">
+    <div class="row mt-5 mb-5 pb-5 justify-content-around">
+
+        <div class="card hover-card" style="width: 18rem;">
+            <img src="img/coffee.jpg" class="card-img-top" alt="Coffee">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="pages/coffee.html" class="stretched-link text-decoration-none text-dark">Coffee</a>
+                </h5>
+                <p class="card-text small text-muted">Hot & iced drinks.</p>
+            </div>
+        </div>
+
+        <div class="card hover-card" style="width: 18rem;">
+            <img src="img/desserts.jpg" class="card-img-top" alt="Desserts">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="pages/desserts.html" class="stretched-link text-decoration-none text-dark">Desserts</a>
+                </h5>
+                <p class="card-text small text-muted">Sweet bakes to go with your cup.</p>
+            </div>
+        </div>
+
+        <div class="card hover-card" style="width: 18rem;">
+            <img src="img/services.jpg" class="card-img-top" alt="Services">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <a href="pages/services.html" class="stretched-link text-decoration-none text-dark">Services</a>
+                </h5>
+                <p class="card-text small text-muted">Catering and workshops.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!---(End) Flex-Container--->
+
+        <!---(Start) Contact--->
+<section class="row mt-5" id="contact">
+  <div class="p-4 contact-box">
+        <h3>Contact Us</h3>
+        <p class="lead">
+            Write here your information
+          </p>
+
+        <form class="row g-3 needs-validation" novalidate>
+            <div class="col-md-4 position-relative">
+              <label for="validationTooltip01" class="form-label">First name</label>
+              <input type="text" class="form-control" id="validationTooltip01" required>
+              <div class="valid-tooltip">
+                Looks good!
+              </div>
+              <div class="invalid-tooltip">
+                Please enter your first name.
+              </div>
+            </div>
+    
+            <div class="col-md-6 position-relative">
+              <label for="validationTooltip02" class="form-label">Last name</label>
+              <input type="text" class="form-control" id="validationTooltip02" required>
+              <div class="valid-tooltip">
+                Looks good!
+              </div>
+              <div class="invalid-tooltip">
+                Please enter your last name.
+              </div>
+                 </div>
+    
+                 <div class="mb-3">
+                    <label for="exampleFormControlInput1" class="form-label">Email address</label>
+                    <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+                  </div>
+    
+            <div class="col-md-6 position-relative">
+              <label for="validationTooltip03" class="form-label">City/Government</label>
+              <input type="text" class="form-control" id="validationTooltip03" required>
+              <div class="invalid-tooltip">
+                Please provide a valid city or government.
+              </div>
+            </div>
+    
+            <div class="col-md-3 position-relative">
+              <label for="validationTooltip05" class="form-label">Zip</label>
+              <input type="text" class="form-control" id="validationTooltip05" required>
+              <div class="invalid-tooltip">
+                Please provide a valid zip.
+              </div>
+            </div>
+    
+            <div class="mb-3">
+                <label for="exampleFormControlTextarea1" class="form-label">Comments</label>
+                <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+              </div>
+    
+            <div class="col-12">
+              <button class="btn btn-primary" type="submit">Submit</button>
+            </div>
+          </form>
+      </div>
+</section>
+    <!---(End) Contact--->
+
+
+    <!---(Start) About--->
+<section class="container">
+    <div class="clearfix mt-5 mb-5" id="about">
+        <img src="img/about.jpg" class="col-md-6 float-md-end mb-3 ms-md-3 about-img" alt="Bean House coffee shop">
+        <h1 class="about-title">About</h1>
+
+        <p>Bean House is a student project about a small coffee shop. Our goal is to serve good coffee in a friendly place.</p>
+
+        <h5 class="about-small">Our Values</h5>
+        <ul class="about-list">
+            <li>Fresh ingredients</li>
+            <li>Fair prices</li>
+            <li>Friendly service</li>
+        </ul>
+    </div>
+</section>
+</main>
+<!---(End) About--->
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
+      <script src= "main.js "></script>
+      <script src="bootstrap-5.3.6-dist/bootstrap-5.3.6-dist/js/bootstrap.min.js"></script>
+    </body>
+        
+
+
+    <!---(Start) Footer--->
+        <footer>
+            <section class="content">
+
+               <div class="serv">
+                <h3>Services</h3>
+
+                <p> <a href="pages/coffee.html"> Coffee </a> </p>
+                <p> <a href="pages/desserts.html"> Desserts </a> </p>
+                <p> <a href="pages/services.html"> Services </a> </p>
+               </div>
+                <hr>
+
+               <div class="social">
+                <h3>Social Media</h3>
+
+                <p> <a href="#"> <i class="fa-brands fa-facebook"></i> Facebook </a> </p>
+                <p> <a href="#"> <i class="fa-brands fa-x-twitter"></i> Twitter </a> </p>
+                <p> <a href="#"> <i class="fa-brands fa-instagram"></i> Instagram </a> </p>
+                <p> <a href="#"> <i class="fa-brands fa-tiktok"></i> Tiktok </a> </p>
+                <p> <a href="#"> <i class="fa-brands fa-linkedin"></i> Linkedin </a> </p>
+                <p> <a href="#"> <i class="fa-brands fa-youtube"></i> Youtube </a> </p>
+                <p> <a href="#"> <i class="fa-brands fa-github"></i> Github </a> </p>
+               </div>
+               <hr>
+
+               <div class="links">
+                <h3>Quick Links</h3>
+
+                    <p> <a href="#home"> Home </a> </p>
+                    <p> <a href="#discover"> Discover </a> </p>
+                    <p> <a href="#contact"> Contact </a> </p>
+                    <p> <a href="#about"> About </a> </p>
+               </div>
+               <hr>
+
+               <div class="details">
+                <h3>Address</h3>
+                   <p> Hurghada, Egypt </p>
+                <h3>Phone Number</h3>
+                   <p> +2010******** </p>
+                <h3>E-Mail</h3>
+                   <p> student******@gmail.com </p>
+               </div>
+            </section>
+
+            <div> 
+                <p class="copyright"> © 2026 Bean House. Student project. </p> 
+            </div>
+        </footer>
+        <!---(End) Footer--->
+         
+</html>
