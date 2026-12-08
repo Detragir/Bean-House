@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,91 +11,99 @@
   <link rel="stylesheet" href="../css/pages.css">
   <link rel="icon" type="image/png" href="../img/logo.png">
   <script src="../js/script.js" defer></script>
+  <script src="../lang.js" defer></script>
 </head>
+
 <body>
-<!---(Start) Div_Nav Bar--->
-        <div>
-           <ul class="menu" id="menu">
-            <li><a href="../index.html" class="dtabs">Home</a></li>
-            <li><a href="#discover" class="dtabs">Discover</a></li>
-            <li><a href="#contact" class="dtabs">Contact</a></li>
-            <li><a href="#about" class="dtabs">About</a></li>
 
-            <button class="btn btn-primary mx-5" onclick="location.href='login/index.html'">Sign In</button>
+  <!---(Start) Div_Nav Bar--->
+  <div>
+    <ul class="menu" id="menu">
+      li><a href="../index.html" class="dtabs" data-ar="الرئيسية">Home</a></li>
+      <li><a href="../index.html#discover" class="dtabs" data-ar="اكتشف">Discover</a></li>
+      <li><a href="../pages/contact.html" class="dtabs" data-ar="تواصل معنا">Contact</a></li>
+      <li><a href="../pages/about.html" class="dtabs" data-ar="من نحن">About</a></li>
+      <li><a href="../login/index.html" class="btn btn-primary" data-ar="تسجيل الدخول">Sign In</a></li>
+      <li><button type="button" class="btn btn-primary lang-btn">العربية</button></li>
 
-            <a href="#" class="close">
-                <span>
-                    <i class="fa-solid fa-xmark"></i>
-                </span>
-            </a>
-           </ul>
-        </div>
+      <a href="#" class="close">
+        <span>
+          <i class="fa-solid fa-xmark"></i>
+        </span>
+      </a>
+    </ul>
+  </div>
 
-        <a href="#menu" class="hamburger">
-            <span class="material-icons"> 
-                <i class="fa-solid fa-bars"></i>
-            </span>
-        </a>
+  <a href="#menu" class="hamburger">
+    <span class="material-icons">
+      <i class="fa-solid fa-bars"></i>
+    </span>
+  </a>
 
 
-        <div class="div_nav">
-            <div class="div1">
-            <li><a href="../index.html">
-                <img src="../img/logo.png" alt="Bean House logo" width="40">
-                <span style="color: white;">Bean House</span>
-                </a></li>
-            </div>
-             
+  <div class="div_nav">
+    <div class="div1">
+      <li><a href="../index.html">
+          <img src="../img/logo.png" alt="Bean House logo" width="40">
+          <span style="color: white;">Bean House</span>
+        </a></li>
+    </div>
 
-            <div class="div2">
-                <ol>
-                    <li><a href="../index.html" class="dtabs">Home</a></li>
-                    <li><a href="#discover"class="dtabs">Discover</a></li>
-                    <li><a href="#contact"class="dtabs">Contact</a></li>
-                    <li><a href="#about"class="dtabs">About</a></li>
-                    <button class="btn btn-primary mx-2" onclick="location.href='login/index.html'">Sign In</button>
-                </ol>
-            </div>
-        </div>
-        <!---(End) Div_Nav Bar--->
+
+    <div class="div2">
+      <ol>
+        <li><a href="../index.html" class="dtabs" data-ar="الرئيسية">Home</a></li>
+        <li><a href="../index.html#discover" class="dtabs" data-ar="اكتشف">Discover</a></li>
+        <li><a href="../pages/contact.html" class="dtabs" data-ar="تواصل معنا">Contact</a></li>
+        <li><a href="../pages/about.html" class="dtabs" data-ar="من نحن">About</a></li>
+        <li><a href="../login/index.html" class="btn btn-primary mx-2" data-ar="تسجيل الدخول">Sign In</a></li>
+        <li><button type="button" class="btn btn-primary lang-btn">العربية</button></li>
+      </ol>
+    </div>
+  </div>
+  <!---(End) Div_Nav Bar--->
 
   <main class="page">
-    <h1>Coffee</h1>
-    <p>Every cup is prepared when you order it.</p>
+    <h1 data-ar="قهوة">Coffee</h1>
+    <p data-ar="كل فنجان يتم تحضيره عندما تطلبه">Every cup is prepared when you order it.</p>
     <div class="grid">
       <article class="card">
         <img src="../img/espresso.jpg" alt="Espresso">
-        <h3>Espresso</h3>
-        <p>A short, strong shot with a rich crema.</p>
+        <h3 data-ar="اسبريسو">Espresso</h3>
+        <p data-ar="جرعة قصيرة وقوية ذات كريما غنية.">A short, strong shot with a rich crema.</p>
         <p class="price">45 EGP</p>
         <button class="add" data-item="Espresso">Add to order</button>
       </article>
       <article class="card">
         <img src="../img/latte.jpg" alt="Latte">
-        <h3>Latte</h3>
-        <p>Espresso with steamed milk and light foam.</p>
+        <h3 data-ar="لاتيه">Latte</h3>
+        <p data-ar="إسبريسو مع حليب مُبخَّر ورغوة خفيفة.">Espresso with steamed milk and light foam.</p>
         <p class="price">75 EGP</p>
         <button class="add" data-item="Latte">Add to order</button>
       </article>
       <article class="card">
         <img src="../img/iced.jpg" alt="Iced Coffee">
-        <h3>Iced Coffee</h3>
-        <p>Chilled coffee over ice for warm days.</p>
+        <h3 data-ar="قهوة مثلجة">Iced Coffee</h3>
+        <p data-ar="قهوة مبردة مع الثلج للأيام الدافئة.">Chilled coffee over ice for warm days.</p>
         <p class="price">70 EGP</p>
         <button class="add" data-item="Iced Coffee">Add to order</button>
       </article>
     </div>
     <section class="order" aria-live="polite">
-      <h2>Your order</h2>
+      <h2 data-ar="طلباتك">Your order</h2>
       <p><span id="count">0</span> item(s), total <span id="total">0</span> EGP</p>
       <button id="clear">Clear order</button>
     </section>
   </main>
+
+  <!---(Start) Footer--->
   <footer>
     <section class="content">
       <div class="serv">
         <h3>Services</h3>
-        <p><a href="coffee.html">Coffee</a></p><p><a href="desserts.html">Desserts</a></p><p><a href="services.html">Services</a></p>
+        <p><a href="../pages/coffee.html" data-ar="القهوة">Coffee</a></p>
+        <p><a href="../pages/desserts.html" data-ar="الحلويات">Desserts</a></p>
+        <p><a href="../pages/services.html" data-ar="الخدمات">Services</a></p>
       </div>
       <div class="social">
         <h3>Social Media</h3>
@@ -104,17 +113,29 @@
         <p><a href="#"><i class="fa-brands fa-tiktok"></i> Tiktok</a></p>
         <p><a href="#"><i class="fa-brands fa-linkedin"></i> Linkedin</a></p>
         <p><a href="#"><i class="fa-brands fa-youtube"></i> Youtube</a></p>
-        <p><a href="#"><i class="fa-brands fa-github"></i> Github</a></p>
-        
+
       </div>
-      <div class="links"><h3>Quick Links</h3><p><a href="../index.html#home">Home</a></p><p><a href="../index.html#discover">Discover</a></p><p><a href="../index.html#contact">Contact</a></p><p><a href="../index.html#about">About</a></p></div>
+      <div class="links">
+        <h3>Quick Links</h3>
+        <p><a href="../index.html#home" data-ar="الرئيسية">Home</a></p>
+        <p><a href="../index.html#discover" data-ar="اكتشف">Discover</a></p>
+        <p><a href="../pages/contact.html" data-ar="تواصل معنا">Contact</a></p>
+        <p><a href="../pages/about.html" data-ar="من نحن">About</a></p>
+      </div>
       <div class="details">
-        <h3>Address</h3><p>Hurghada, Egypt</p>
-        <h3>Phone Number</h3><p>+2010********</p>
-        <h3>E-Mail</h3><p>student******@gmail.com</p>
+        <h3 data-ar="العنوان">Address</h3>
+        <p data-ar="الغردقة، مصر">Hurghada, Egypt</p>
+        <h3 data-ar="التليفون">Phone Number</h3>
+        <p dir="ltr">+2010********</p>
+        <h3 data-ar="البريد الإلكتروني">E-Mail</h3>
+        <p>student******@gmail.com</p>
       </div>
+
     </section>
     <p class="copyright">© <span id="year">2026</span> Bean House. Student project.</p>
   </footer>
+  <!---(End) Footer--->
+
 </body>
+
 </html>

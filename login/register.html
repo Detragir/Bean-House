@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,93 +10,101 @@
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="style.css">
   <script src="main.js" defer></script>
+  <script src="../lang.js" defer></script>
 </head>
+
 <body>
   <!---(Start) Div_Nav Bar--->
-        <div>
-           <ul class="menu" id="menu">
-            <li><a href="../index.html" class="dtabs">Home</a></li>
-            <li><a href="#discover" class="dtabs">Discover</a></li>
-            <li><a href="#contact" class="dtabs">Contact</a></li>
-            <li><a href="#about" class="dtabs">About</a></li>
+  <div>
+    <ul class="menu" id="menu">
+      li><a href="../index.html" class="dtabs" data-ar="الرئيسية">Home</a></li>
+      <li><a href="../index.html#discover" class="dtabs" data-ar="اكتشف">Discover</a></li>
+      <li><a href="../pages/contact.html" class="dtabs" data-ar="تواصل معنا">Contact</a></li>
+      <li><a href="../pages/about.html" class="dtabs" data-ar="من نحن">About</a></li>
+      <li><a href="../login/index.html" class="btn btn-primary" data-ar="تسجيل الدخول">Sign In</a></li>
+      <li><button type="button" class="btn btn-primary lang-btn">العربية</button></li>
 
-            <button class="btn btn-primary mx-5" onclick="location.href='login/index.html'">Sign In</button>
+      <a href="#" class="close">
+        <span>
+          <i class="fa-solid fa-xmark"></i>
+        </span>
+      </a>
+    </ul>
+  </div>
 
-            <a href="#" class="close">
-                <span>
-                    <i class="fa-solid fa-xmark"></i>
-                </span>
-            </a>
-           </ul>
-        </div>
-
-        <a href="#menu" class="hamburger">
-            <span class="material-icons"> 
-                <i class="fa-solid fa-bars"></i>
-            </span>
-        </a>
+  <a href="#menu" class="hamburger">
+    <span class="material-icons">
+      <i class="fa-solid fa-bars"></i>
+    </span>
+  </a>
 
 
-        <div class="div_nav">
-            <div class="div1">
-            <li><a href="../index.html">
-                <img src="../img/logo.png" alt="Bean House logo" width="40">
-                <span style="color: white;">Bean House</span>
-                </a></li>
-            </div>
-             
+  <div class="div_nav">
+    <div class="div1">
+      <li><a href="../index.html">
+          <img src="../img/logo.png" alt="Bean House logo" width="40">
+          <span style="color: white;">Bean House</span>
+        </a></li>
+    </div>
 
-            <div class="div2">
-                <ol>
-                    <li><a href="../index.html" class="dtabs">Home</a></li>
-                    <li><a href="#discover"class="dtabs">Discover</a></li>
-                    <li><a href="#contact"class="dtabs">Contact</a></li>
-                    <li><a href="#about"class="dtabs">About</a></li>
-                    <button class="btn btn-primary mx-2" onclick="location.href='login/index.html'">Sign In</button>
-                </ol>
-            </div>
-        </div>
-        <!---(End) Div_Nav Bar--->
+
+    <div class="div2">
+      <ol>
+        <li><a href="../index.html" class="dtabs" data-ar="الرئيسية">Home</a></li>
+        <li><a href="../index.html#discover" class="dtabs" data-ar="اكتشف">Discover</a></li>
+        <li><a href="../pages/contact.html" class="dtabs" data-ar="تواصل معنا">Contact</a></li>
+        <li><a href="../pages/about.html" class="dtabs" data-ar="من نحن">About</a></li>
+        <li><a href="../login/index.html" class="btn btn-primary mx-2" data-ar="تسجيل الدخول">Sign In</a></li>
+        <li><button type="button" class="btn btn-primary lang-btn">العربية</button></li>
+      </ol>
+    </div>
+  </div>
+  <!---(End) Div_Nav Bar--->
 
   <main class="container-fluid">
     <div class="row min-vh-100">
       <div class="col-md-6 d-flex align-items-center justify-content-center p-4">
         <div class="auth-box">
-          <h1>Create your account</h1>
-          <p>Join us for your next cup.</p>
+          <h1 data-ar="قم بانشاء حساب">Create your account</h1>
+          <p data-ar="انضم الينا لفنجانك التالى">Join us for your next cup.</p>
           <div id="notification" class="alert alert-success d-none" role="status"></div>
           <form id="registrationForm" novalidate>
-          <div class="mb-3">
-            <label for="username" class="form-label">Username</label>
-            <div class="input-group">
-              <input type="text" class="form-control" id="username" placeholder="3 to 20 letters or numbers">
+            <div class="mb-3">
+              <label for="username" class="form-label">Username</label>
+              <div class="input-group">
+                <input type="text" class="form-control" id="username" placeholder="3 to 20 letters or numbers">
+              </div>
+              <small id="usernameError" class="error"></small>
             </div>
-            <small id="usernameError" class="error"></small>
-          </div>
-          <div class="mb-3">
-            <label for="email" class="form-label">Email</label>
-            <div class="input-group">
-              <input type="email" class="form-control" id="email" placeholder="name@example.com">
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <div class="input-group">
+                <input type="email" class="form-control" id="email" placeholder="name@example.com">
+              </div>
+              <small id="emailError" class="error"></small>
             </div>
-            <small id="emailError" class="error"></small>
-          </div>
-          <div class="mb-3">
-            <label for="password" class="form-label">Password</label>
-            <div class="input-group">
-              <input type="password" class="form-control" id="password" placeholder="At least 8 characters"><button type="button" class="btn eye" data-target="password" aria-label="Show password"><i class="fa-solid fa-eye"></i></button>
+            <div class="mb-3">
+              <label for="password" class="form-label">Password</label>
+              <div class="input-group">
+                <input type="password" class="form-control" id="password" placeholder="At least 8 characters"><button
+                  type="button" class="btn eye" data-target="password" aria-label="Show password"><i
+                    class="fa-solid fa-eye"></i></button>
+              </div>
+              <small id="passwordError" class="error"></small>
             </div>
-            <small id="passwordError" class="error"></small>
-          </div>
-          <div class="mb-3">
-            <label for="confirmPassword" class="form-label">Confirm password</label>
-            <div class="input-group">
-              <input type="password" class="form-control" id="confirmPassword" placeholder="Type it again"><button type="button" class="btn eye" data-target="confirmPassword" aria-label="Show password"><i class="fa-solid fa-eye"></i></button>
+            <div class="mb-3">
+              <label for="confirmPassword" class="form-label">Confirm password</label>
+              <div class="input-group">
+                <input type="password" class="form-control" id="confirmPassword" placeholder="Type it again"><button
+                  type="button" class="btn eye" data-target="confirmPassword" aria-label="Show password"><i
+                    class="fa-solid fa-eye"></i></button>
+              </div>
+              <small id="confirmPasswordError" class="error"></small>
             </div>
-            <small id="confirmPasswordError" class="error"></small>
-          </div>
-          <button type="submit" class="btn btn-coffee w-100">Create account</button>
+            <button type="submit" class="btn btn-coffee w-100" data-ar="قم بانشاء حساب">Create account</button>
           </form>
-          <p class="mt-3 text-center">Already have an account? <a href="index.html">Sign in</a></p>
+          <p class="mt-3 text-center"> <span data-ar="هل لديك  حساب؟">Already have an account?</span> <a
+              href="index.html" data-ar="سجل دخولك">Sign in</a></p>
         </div>
       </div>
       <div class="col-md-6 d-none d-md-flex align-items-center justify-content-center">
@@ -103,11 +112,15 @@
       </div>
     </div>
   </main>
+
+  <!---(Start) Footer--->
   <footer>
     <section class="content">
       <div class="serv">
         <h3>Services</h3>
-        <p><a href="../pages/coffee.html">Coffee</a></p><p><a href="../pages/desserts.html">Desserts</a></p><p><a href="../pages/services.html">Services</a></p>
+        <p><a href="../pages/coffee.html" data-ar="القهوة">Coffee</a></p>
+        <p><a href="../pages/desserts.html" data-ar="الحلويات">Desserts</a></p>
+        <p><a href="../pages/services.html" data-ar="الخدمات">Services</a></p>
       </div>
       <div class="social">
         <h3>Social Media</h3>
@@ -117,17 +130,29 @@
         <p><a href="#"><i class="fa-brands fa-tiktok"></i> Tiktok</a></p>
         <p><a href="#"><i class="fa-brands fa-linkedin"></i> Linkedin</a></p>
         <p><a href="#"><i class="fa-brands fa-youtube"></i> Youtube</a></p>
-        <p><a href="#"><i class="fa-brands fa-github"></i> Github</a></p>
-        
+
       </div>
-      <div class="links"><h3>Quick Links</h3><p><a href="../index.html#home">Home</a></p><p><a href="../index.html#discover">Discover</a></p><p><a href="../index.html#contact">Contact</a></p><p><a href="../index.html#about">About</a></p></div>
+      <div class="links">
+        <h3>Quick Links</h3>
+        <p><a href="../index.html#home" data-ar="الرئيسية">Home</a></p>
+        <p><a href="../index.html#discover" data-ar="اكتشف">Discover</a></p>
+        <p><a href="../pages/contact.html" data-ar="تواصل معنا">Contact</a></p>
+        <p><a href="../pages/about.html" data-ar="من نحن">About</a></p>
+      </div>
       <div class="details">
-        <h3>Address</h3><p>Hurghada, Egypt</p>
-        <h3>Phone Number</h3><p>+2010********</p>
-        <h3>E-Mail</h3><p>student******@gmail.com</p>
+        <h3 data-ar="العنوان">Address</h3>
+        <p data-ar="الغردقة، مصر">Hurghada, Egypt</p>
+        <h3 data-ar="التليفون">Phone Number</h3>
+        <p dir="ltr">+2010********</p>
+        <h3 data-ar="البريد الإلكتروني">E-Mail</h3>
+        <p>student******@gmail.com</p>
       </div>
+
     </section>
     <p class="copyright">© <span id="year">2026</span> Bean House. Student project.</p>
   </footer>
+  <!---(End) Footer--->
+
 </body>
+
 </html>
